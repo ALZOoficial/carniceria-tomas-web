@@ -19,3 +19,6 @@ _gen/*
 !_gen/v2/
 _gen/v2/*
 !_gen/v2/prompts.txt
+
+# Material original del cliente (pesado): se procesa a site/public/media
+_material-cliente/

@@ -129,7 +129,7 @@ export const presentationVideo: {
   poster: string;
   instagramUrl: string | null;
 } = {
-  src: null,
-  poster: `${BASE}/media/photos/interior-1280.webp`,
+  src: `${BASE}/media/video/presentacion.mp4`,
+  poster: `${BASE}/media/video/presentacion-poster.jpg`,
   instagramUrl: null,
 };

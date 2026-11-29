@@ -46,19 +46,25 @@ En cada producto, `origin` (procedencia) y `supplier` (proveedor) a `null` se mu
 - **Por qué Kling 4.0:** Seedance 2.5 cuesta lo mismo con audio que sin él (96 créditos por toma).
 - **Pasos y prompts:** en `_gen/v2/prompts.txt`.
 - **Alternativa ligera:** con movimiento reducido o ahorro de datos se muestra una imagen fija del interior.
+
 ## Datos pendientes de confirmar con Tomás
 
-1. **Procedencia y proveedor** de los productos que aparecen como «Pendiente de confirmar»: chuletón, lomo alto, solomillo, lomo de vacuno, wagyu, carnes maduradas, osobuco, cerdo fresco, cerdo ibérico, cordero y pollo. También el proveedor de la ternera de Guadarrama y la procedencia del Black Angus Yerbas Bajas y de las morcillas De Sotillo.
-2. **Fotos reales** que faltan: cerdo, carnes maduradas, pollo fresco, hamburguesas de pavo, albóndigas y pinchitos, berenjena rellena y morcillas De Sotillo.
-3. **WhatsApp:** confirmar que el 956 51 52 57 recibe WhatsApp (se indicó que sí).
-4. **Productos halal:** El Faro (2021) dice que venden productos «100 % halal». No se ha puesto en la web hasta confirmar que sigue vigente.
-5. **Reparto a domicilio:** en 2021 no había. Algunas fichas recientes lo mencionan, pero no está confirmado y no aparece en la web.
-6. **Hora de apertura:** Google indica 10:00 y El Pueblo (2023) habla de las 9:30. La web usa el horario de Google.
-7. **Dominio** definitivo (ver `SITE_URL`).
-8. **Aviso legal y política de privacidad** (LSSI/RGPD): hacen falta el titular, el NIF y el correo de contacto. No se han inventado.
-9. **Vídeo de presentación de Instagram** (sección preparada, ahora muestra «Estreno muy pronto»).
-10. **Más reseñas con nombre:** Google solo muestra 3 sin iniciar sesión. Si queréis más, se pueden copiar desde el perfil.
+1. **Número de WhatsApp nuevo:** el cliente enviará un número distinto. Se cambia en un único sitio, `whatsapp` en `site/src/data/business.ts`, y afecta a las fichas, a Navidad, al botón flotante y al contacto.
+2. **Procedencia y proveedor** de los productos que aparecen como «Pendiente de confirmar»: la mayoría del vacuno, el cerdo, el cordero y las aves. Ya confirmados: wagyu (Japón, según la etiqueta), ternera de Guadarrama, morcilla de Burgos (Ríos) y relleno de Serón (Peña Cruz).
+3. **Fotos reales** que aún faltan (ahora con imagen de banco «Imagen ilustrativa»): carnes maduradas, otros cortes ibéricos, pollo fresco, hamburguesas de pavo y berenjena rellena. Las morcillas De Sotillo siguen sin foto.
+4. **Fotos del material de noviembre de 2026 que no se han usado:**
+   - la 33 (tomahawk), por llevar la marca de agua de Adobe Stock;
+   - la 83, por ser una captura de Facebook;
+   - los duplicados.
 
+   Algunas fotos de producto (hamburguesas, solomillos, secreto, pierna de cordero, tiras de pollo, albóndigas…) parecen de banco. Confirmar que el cliente tiene derecho a usarlas.
+5. **Navidad:** al acabar la campaña, `navidad.activa = false` en `site/src/data/navidad.ts`. El cartel de Wagyu (foto 55) no venía marcado con N, pero es «Especial Navidad» y se ha incluido.
+6. **Productos halal:** El Faro (2021) dice que venden productos «100 % halal». No se ha puesto en la web hasta confirmar que sigue vigente.
+7. **Reparto a domicilio:** sin confirmar; no aparece en la web.
+8. **Hora de apertura:** Google indica 10:00 y El Pueblo (2023) habla de las 9:30. La web usa el horario de Google.
+9. **Dominio** definitivo (ver `SITE_URL`).
+10. **Aviso legal y política de privacidad** (LSSI/RGPD): hacen falta el titular, el NIF y el correo de contacto.
+11. **Vídeo de presentación:** ahora se usa el vídeo del mostrador que envió el cliente (848×478, baja resolución). Si hay uno de mayor calidad (el de Instagram), se sustituye en `site/public/media/video/presentacion.mp4`.
 ## Fuentes de los datos
 
 - Google Business: dirección, teléfono, horario, valoración 4,4 con 26 reseñas y las reseñas citadas.

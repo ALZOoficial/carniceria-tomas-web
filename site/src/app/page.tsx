@@ -1,9 +1,11 @@
 import About from "@/components/About";
 import Catalog from "@/components/Catalog";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import Footer from "@/components/Footer";
 import HechoEnCasa from "@/components/HechoEnCasa";
 import HeroScroll from "@/components/HeroScroll";
 import LedTicker from "@/components/LedTicker";
+import Navidad from "@/components/Navidad";
 import Preloader from "@/components/Preloader";
 import PresentationVideo from "@/components/PresentationVideo";
 import Press from "@/components/Press";
@@ -21,15 +23,17 @@ export default function Home() {
       <SiteHeader />
       <main>
         <HeroScroll />
+        <Navidad />
         <LedTicker />
         <About />
-        <HechoEnCasa />
         <Catalog />
+        <HechoEnCasa />
         <Press />
         <PresentationVideo />
         <Visit />
       </main>
       <Footer />
+      <FloatingWhatsApp />
       <Reveal />
     </>
   );

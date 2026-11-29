@@ -9,12 +9,13 @@ gsap.registerPlugin(ScrollTrigger);
 
 /** Lo que sale del obrador de la tienda (todas son fotos reales de Instagram @lacarniceriadetomas). */
 const pieces = [
-  { img: "pastel-tomate", name: "Pastel de carne «tomate»", note: "El trampantojo de la casa." },
-  { img: "hamburguesas", name: "Hamburguesas con nombre", note: "«Legendario», «La locura», «Te la tienes que ganar»…" },
-  { img: "roscon-salado", name: "Roscón de Reyes salado", note: "Carne picada, jamón, queso y hojaldre." },
-  { img: "chorizos", name: "Chorizos de la casa", note: "Elaboración artesanal, a la vista." },
-  { img: "hojaldres", name: "Hojaldres rellenos", note: "Listos para el horno." },
-  { img: "halloween", name: "Creaciones de temporada", note: "Cada fecha trae sus piezas." },
+  { img: "trampantojos-a", name: "Trampantojos de carne", note: "Parecen pasteles y son de carne." },
+  { img: "pastel-tomate-b", name: "Pastel de carne «tomate»", note: "El trampantojo de la casa." },
+  { img: "hojaldres-a", name: "Hojaldres rellenos", note: "Listos para el horno." },
+  { img: "roscon-a", name: "Roscón salado", note: "Carne picada, jamón, queso y hojaldre." },
+  { img: "lomo-iberico-relleno", name: "Lomo ibérico relleno", note: "Preparado en la casa." },
+  { img: "chorizos-a", name: "Chorizos de la casa", note: "Elaboración artesanal, a la vista." },
+  { img: "temporada-b", name: "Creaciones de temporada", note: "Cada fecha trae sus piezas." },
 ];
 
 /**
@@ -67,7 +68,7 @@ export default function HechoEnCasa() {
   }, []);
 
   return (
-    <section ref={wrap} aria-labelledby="casa-title casa-title-m" className="relative overflow-hidden border-y border-line bg-[#0a0a0b]">
+    <section ref={wrap} aria-labelledby="casa-title casa-title-m" className="relative overflow-clip border-y border-line bg-[#0a0a0b]">
       {/* Título en móvil: fuera del carrusel, con su margen */}
       <div className="px-5 pb-10 pt-20 sm:px-8 lg:hidden">
         <h2 id="casa-title-m" className="display text-[clamp(3rem,13vw,4.5rem)] leading-[1.04]">

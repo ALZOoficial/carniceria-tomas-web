@@ -190,7 +190,7 @@ function RecPiece({ onPlay }: { onPlay: () => void }) {
 export default function Press() {
   const [player, setPlayer] = useState<null | "yt" | "fb">(null);
   return (
-    <section id="nos-han-visitado" aria-labelledby="press-title" className="relative overflow-hidden border-t border-line bg-[#080808] py-24 sm:py-32">
+    <section id="nos-han-visitado" aria-labelledby="press-title" className="relative overflow-clip border-t border-line bg-[#080808] py-24 sm:py-32">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <h2 id="press-title" className="display text-[clamp(3rem,8vw,7.5rem)] leading-[1.04]" data-reveal>
           Nos han <span className="led-text">visitado.</span>

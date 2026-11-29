@@ -38,10 +38,10 @@ export default function About() {
         <figure className="relative lg:col-span-6" data-reveal>
           <div className="relative overflow-hidden rounded-[6px]">
             <img
-              src={photo("interior", 1280)}
-              srcSet={`${photo("interior", 640)} 640w, ${photo("interior", 1280)} 1280w`}
+              src={photo("tomas", 1280)}
+              srcSet={`${photo("tomas", 640)} 640w, ${photo("tomas", 1280)} 1280w`}
               sizes="(min-width: 1024px) 45vw, 100vw"
-              alt="Interior de la tienda: mostrador refrigerado, paredes rojas y la vaca de la entrada"
+              alt="Tomás en el mostrador de la tienda de la calle Real"
               loading="lazy"
               className="aspect-[4/3] w-full object-cover"
             />

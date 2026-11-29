@@ -17,7 +17,10 @@ export const business = {
   geo: { lat: 35.8880992, lng: -5.305901 },
   /** Teléfono fijo, que también atiende WhatsApp (confirmado por el cliente). */
   phone: { display: "956 51 52 57", e164: "+34956515257" },
-  /** Número usado en todos los enlaces de WhatsApp. Solo dígitos, con prefijo de país. */
+  /**
+   * Número usado en TODOS los enlaces de WhatsApp (fichas, Navidad, botón flotante, contacto).
+   * PENDIENTE: el cliente enviará un número de WhatsApp distinto. Cámbialo aquí (solo dígitos, con prefijo 34).
+   */
   whatsapp: "34956515257",
   instagram: { handle: "@lacarniceriadetomas", url: "https://www.instagram.com/lacarniceriadetomas/" },
   googleMaps:
