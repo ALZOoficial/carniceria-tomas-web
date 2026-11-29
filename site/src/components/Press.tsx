@@ -41,11 +41,11 @@ function Caption({ outlet, date, dateTime, title, href, cta, onClick }: { outlet
       </p>
       <h3 className="display mt-2 text-[clamp(1.6rem,2.4vw,2.2rem)] leading-[1.04]">{title}</h3>
       {onClick ? (
-        <button type="button" onClick={onClick} className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-bone underline decoration-led/70 underline-offset-[6px] hover:decoration-led">
+        <button type="button" onClick={onClick} className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-bone underline decoration-led/70 underline-offset-[6px] hover:decoration-led">
           {cta} <PlayIcon className="size-3.5" />
         </button>
       ) : (
-        <a href={href} target="_blank" rel="noopener" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-bone underline decoration-led/70 underline-offset-[6px] hover:decoration-led">
+        <a href={href} target="_blank" rel="noopener" className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-bone underline decoration-led/70 underline-offset-[6px] hover:decoration-led">
           {cta} <ExternalIcon />
         </a>
       )}

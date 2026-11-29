@@ -197,7 +197,7 @@ function CategoryPanel({ c, onBack, onSwitch }: { c: Category; onBack: () => voi
 function Field({ label, value, note }: { label: string; value: string | null; note?: string }) {
   return (
     <div className="min-w-0" title={note}>
-      <dt className="text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-led">{label}</dt>
+      <dt className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-led">{label}</dt>
       <dd className={`mt-0.5 text-[0.85rem] leading-snug ${value ? "font-medium text-bone" : "text-mute"}`}>{value ?? "Pendiente de confirmar"}</dd>
     </div>
   );
@@ -223,12 +223,12 @@ export function ProductCard({ p }: { p: Product }) {
           </div>
         )}
         {p.status && (
-          <span className="absolute left-2.5 top-2.5 z-10 rounded-full bg-black/70 px-2.5 py-1 text-[0.7rem] font-medium text-bone backdrop-blur">
+          <span className="absolute left-2.5 top-2.5 z-10 rounded-full bg-black/70 px-2.5 py-1 text-[0.75rem] font-medium text-bone backdrop-blur">
             {p.status === "temporada" ? "De temporada" : "Por encargo"}
           </span>
         )}
         {p.stockImage && (
-          <span className="absolute right-2.5 top-2.5 z-10 rounded-full bg-black/60 px-2 py-0.5 text-[0.65rem] text-bone/80 backdrop-blur">Imagen ilustrativa</span>
+          <span className="absolute right-2.5 top-2.5 z-10 rounded-full bg-black/60 px-2 py-0.5 text-[0.72rem] text-bone/85 backdrop-blur">Imagen ilustrativa</span>
         )}
       </div>
       <div className="flex flex-1 flex-col pt-3">
