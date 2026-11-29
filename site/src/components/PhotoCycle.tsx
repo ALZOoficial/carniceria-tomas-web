@@ -53,7 +53,7 @@ export default function PhotoCycle({
         />
       ))}
       {n > 1 && (
-        <div className={`absolute left-1/2 z-10 flex -translate-x-1/2 gap-1.5 ${dotsClassName}`} role="group" aria-label="Fotos del producto">
+        <div className={`absolute left-1/2 z-10 flex -translate-x-1/2 gap-0 ${dotsClassName}`} role="group" aria-label="Fotos del producto">
           {srcs.map((s, k) => (
             <button
               key={s.src}
@@ -61,7 +61,7 @@ export default function PhotoCycle({
               onClick={(e) => { e.stopPropagation(); setI(k); }}
               aria-label={`Ver foto ${k + 1} de ${n}`}
               aria-pressed={k === i}
-              className="grid size-6 place-items-center"
+              className="grid size-8 place-items-center"
             >
               <span className={`block h-1.5 rounded-full transition-all duration-500 ${k === i ? "w-5 bg-white" : "w-1.5 bg-white/50"}`} />
             </button>

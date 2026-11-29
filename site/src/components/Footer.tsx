@@ -4,7 +4,7 @@ import { BASE } from "@/lib/base";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-line bg-black pb-10 pt-20">
+    <footer className="relative overflow-hidden border-t border-line bg-black pb-28 pt-20 sm:pb-10">
       <div className="mx-auto grid max-w-[1440px] gap-12 px-4 sm:px-6 md:grid-cols-[auto_1fr] lg:px-10">
         <img src={`${BASE}/media/brand/logo.webp`} alt={business.name} width={720} height={720} loading="lazy" className="-ml-4 -mt-6 w-56" />
         <div className="grid gap-8 text-sm sm:grid-cols-3">
@@ -27,8 +27,8 @@ export default function Footer() {
           <div>
             <p className="dot text-xs tracking-[0.16em] text-led">Contacto</p>
             <p className="mt-3 space-y-1 text-bone/80">
-              <a className="block hover:text-bone" href={`tel:${business.phone.e164}`}>{business.phone.display}</a>
-              <a className="inline-flex items-center gap-2 hover:text-bone" href={business.instagram.url} target="_blank" rel="noopener">
+              <a className="flex min-h-11 items-center hover:text-bone" href={`tel:${business.phone.e164}`}>{business.phone.display}</a>
+              <a className="inline-flex min-h-11 items-center gap-2 hover:text-bone" href={business.instagram.url} target="_blank" rel="noopener">
                 <InstagramIcon className="size-4" /> {business.instagram.handle}
               </a>
             </p>

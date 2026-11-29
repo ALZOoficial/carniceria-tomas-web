@@ -64,7 +64,7 @@ export default function HoursBoard() {
             </span>
           )}
         </div>
-        <div className="relative mt-2 h-4 text-[0.7rem] text-mute">
+        <div className="relative mt-2 h-4 text-[0.75rem] text-mute">
           {ticks.map((t) => (
             <span key={t} className="dot absolute -translate-x-1/2" style={{ left: pct(t * 60) }}>{t}</span>
           ))}

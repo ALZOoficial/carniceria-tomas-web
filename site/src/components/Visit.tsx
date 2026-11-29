@@ -77,7 +77,7 @@ export default function Visit() {
               <Stars value={business.rating.value} />
               <span className="text-sm text-mute">{business.rating.count} reseñas</span>
             </div>
-            <a href={business.googleMaps} target="_blank" rel="noopener" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold underline decoration-led/70 underline-offset-[6px]">
+            <a href={business.googleMaps} target="_blank" rel="noopener" className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold underline decoration-led/70 underline-offset-[6px]">
               Ver todas en Google <ExternalIcon />
             </a>
           </div>

@@ -233,7 +233,7 @@ export function ProductCard({ p }: { p: Product }) {
       </div>
       <div className="flex flex-1 flex-col pt-3">
         <h4 className="display text-[clamp(1.25rem,2vw,1.6rem)] leading-[1.04]">{p.name}</h4>
-        {p.description && <p className="mt-1.5 line-clamp-2 text-[0.85rem] text-bone/65">{p.description}</p>}
+        {p.description && <p className="mt-1.5 text-[0.85rem] text-bone/65">{p.description}</p>}
         <dl className="mt-3 grid gap-2 sm:grid-cols-2">
           <Field label="Procedencia" value={p.origin} note={p.originNote} />
           <Field label="Proveedor" value={p.supplier} note={p.supplierNote} />

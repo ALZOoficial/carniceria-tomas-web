@@ -98,7 +98,7 @@ function TvPiece({ onPlay }: { onPlay: () => void }) {
           <span className="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-brand/90 text-white shadow-[0_0_30px_rgb(255_43_43/0.6)] transition group-hover:scale-110">
             <PlayIcon className="size-6 translate-x-0.5" />
           </span>
-          <span className="dot absolute left-[6%] top-[7%] text-[clamp(0.6rem,1.2vw,0.85rem)] text-white/85 [text-shadow:0_0_6px_rgb(255_255_255/0.6)]">FaroTV · {yt.duration}</span>
+          <span aria-hidden="true" className="dot absolute left-[6%] top-[7%] text-[clamp(0.6rem,1.2vw,0.85rem)] text-white/85 [text-shadow:0_0_6px_rgb(255_255_255/0.6)]">FaroTV · {yt.duration}</span>
         </button>
       </div>
       <Caption outlet={yt.outlet} date={yt.date} dateTime={yt.dateTime} title={yt.title} cta="Ver el reportaje" onClick={onPlay} />
@@ -145,7 +145,7 @@ function PaperPiece() {
       <a href={faro.url} target="_blank" rel="noopener" className="group relative mx-auto block max-w-[560px] overflow-hidden" aria-label={`Leer en ${faro.outlet}: ${faro.title}`}>
         <img src={`${BASE}/media/press/paper.webp`} alt="" width={1200} height={896} loading="lazy" className="w-full mix-blend-lighten transition duration-700 group-hover:scale-[1.02]" />
         {/* Cabecera y titular reales */}
-        <div className="absolute left-[16.7%] top-[14.8%] flex h-[12.8%] w-[63.3%] -rotate-[6.6deg] flex-col justify-center px-[2%] text-[#151515] [container-type:inline-size]">
+        <div aria-hidden="true" className="absolute left-[16.7%] top-[14.8%] flex h-[12.8%] w-[63.3%] -rotate-[6.6deg] flex-col justify-center px-[2%] text-[#151515] [container-type:inline-size]">
           <span className="font-serif text-[7.4cqw] font-bold leading-none tracking-tight">El Faro de Ceuta</span>
           <span className="mt-[1.4cqw] text-[3.1cqw] font-semibold leading-tight">La carnicería de Tomás, las mejores carnes y de todos los tipos en el centro</span>
         </div>
