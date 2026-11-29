@@ -69,7 +69,7 @@ for (const [name, file] of Object.entries(posters)) {
   }
 }
 
-// Vídeo del mostrador para «Pasa y mira el mostrador» (sin audio)
+// Vídeo del mostrador para «Pasa y mira el mostrador» (sin audio). Se une después con el vídeo de WhatsApp del 29/11 (ver README).
 const VID = path.join(ROOT, "site/public/media/video");
 fs.mkdirSync(VID, { recursive: true });
 execFileSync(ffmpeg, ["-hide_banner", "-loglevel", "error", "-y", "-i", path.join(SRC, "mostrador.mp4"), "-an", "-c:v", "libx264", "-crf", "24", "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart", path.join(VID, "presentacion.mp4")]);
