@@ -49,7 +49,7 @@ En cada producto, `origin` (procedencia) y `supplier` (proveedor) a `null` se mu
 
 ## Datos pendientes de confirmar con Tomás
 
-1. **Número de WhatsApp nuevo:** el cliente enviará un número distinto. Se cambia en un único sitio, `whatsapp` en `site/src/data/business.ts`, y afecta a las fichas, a Navidad, al botón flotante y al contacto.
+1. **Teléfono y WhatsApp:** +34 650 64 23 06 (facilitado por el cliente en noviembre de 2026). Se cambia en ``site/src/data/business.ts`` (``phone`` y ``whatsapp``).
 2. **Procedencia y proveedor** de los productos que aparecen como «Pendiente de confirmar»: la mayoría del vacuno, el cerdo, el cordero y las aves. Ya confirmados: wagyu (Japón, según la etiqueta), ternera de Guadarrama, morcilla de Burgos (Ríos) y relleno de Serón (Peña Cruz).
 3. **Fotos reales** que aún faltan (ahora con imagen de banco «Imagen ilustrativa»): carnes maduradas, otros cortes ibéricos, pollo fresco, hamburguesas de pavo y berenjena rellena. Las morcillas De Sotillo siguen sin foto.
 4. **Material de noviembre de 2026:** están en la web todas las fotos únicas.

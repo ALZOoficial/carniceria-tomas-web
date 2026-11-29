@@ -16,12 +16,12 @@ export const business = {
   landmark: "Frente a La Despensa de Marta",
   geo: { lat: 35.8880992, lng: -5.305901 },
   /** Teléfono fijo, que también atiende WhatsApp (confirmado por el cliente). */
-  phone: { display: "956 51 52 57", e164: "+34956515257" },
+  phone: { display: "650 64 23 06", e164: "+34650642306" },
   /**
    * Número usado en TODOS los enlaces de WhatsApp (fichas, Navidad, botón flotante, contacto).
-   * PENDIENTE: el cliente enviará un número de WhatsApp distinto. Cámbialo aquí (solo dígitos, con prefijo 34).
+   * Solo dígitos, con prefijo 34. Número facilitado por el cliente (noviembre de 2026).
    */
-  whatsapp: "34956515257",
+  whatsapp: "34650642306",
   instagram: { handle: "@lacarniceriadetomas", url: "https://www.instagram.com/lacarniceriadetomas/" },
   googleMaps:
     "https://www.google.com/maps/place/La+carnicer%C3%ADa+de+Tom%C3%A1s/@35.8880992,-5.305901,17z/data=!3m1!4b1!4m6!3m5!1s0xd0ca4005a0d5c8b:0xb3925237ce9b9a10!8m2!3d35.8880992!4d-5.305901!16s%2Fg%2F11f3_tdr01",
