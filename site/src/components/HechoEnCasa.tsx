@@ -121,7 +121,8 @@ export default function HechoEnCasa() {
       {/* Progreso y aviso para deslizar */}
       <div className="mx-auto max-w-[1400px] px-5 pt-6 sm:px-8 lg:px-12" aria-hidden="true">
         <div className="h-[2px] w-full overflow-hidden rounded-full bg-white/10">
-          <div ref={bar} className="h-full w-full origin-left scale-x-[0.15] rounded-full bg-led shadow-[0_0_8px_var(--led)] transition-transform duration-150" />
+          {/* Solo transform (no la clase scale-x de Tailwind, que usa la propiedad `scale` y se multiplicaría) */}
+          <div ref={bar} style={{ transform: "scaleX(0.15)" }} className="h-full w-full origin-left rounded-full bg-led shadow-[0_0_8px_var(--led)] transition-transform duration-150" />
         </div>
         <p className={`mt-4 flex items-center gap-2 text-sm text-bone/75 transition-opacity duration-500 md:hidden ${touched ? "opacity-0" : "opacity-100"}`}>
           Desliza para ver más

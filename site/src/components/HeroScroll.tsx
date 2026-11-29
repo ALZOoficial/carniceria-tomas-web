@@ -176,7 +176,7 @@ export default function HeroScroll() {
         {/* Progreso de la secuencia */}
         {!isStatic && (
           <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[2px] bg-white/[0.06]">
-            <div data-hero="progress" className="h-full origin-left scale-x-0 bg-led shadow-[0_0_10px_var(--led)]" />
+            <div data-hero="progress" style={{ transform: "scaleX(0)" }} className="h-full origin-left bg-led shadow-[0_0_10px_var(--led)]" />
           </div>
         )}
       </div>
